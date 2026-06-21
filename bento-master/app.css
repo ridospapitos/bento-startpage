@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap');
+
+:root {
+  --accent: #bd93f9;
+  --bg: #120f1d;
+  --sbg: #221c38;
+  --fg: #d1cbe3;
+  --sfg: #120f1d;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Open Sans', sans-serif; transition: 0.2s ease-in-out; text-decoration: none; }
+
+body { width: 100vw; height: 100vh; background-color: var(--bg); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+.container {
+  width: 155vh; height: 85vh; display: grid;
+  grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(4, 1fr);
+  grid-gap: 30px; padding: 20px;
+}
+
+.timeBlock { grid-row: 1 / span 2; grid-column: 1 / span 2; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.weatherBlock { grid-column: 3 / span 2; grid-row: 1 / span 2; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.date, .weather, .clock { display: flex; align-items: center; justify-content: center; }
+.date { margin-top: 30px; }
+
+#hour, #separator, #minutes { font-size: 11vh; font-weight: bolder; color: var(--fg); }
+#month, #day { font-size: 7vh; font-weight: bold; color: var(--fg); }
+#day { margin-left: 1.5rem; }
+#greetings { font-size: 2.5vh; color: var(--fg); margin-top: 10px; }
+.weatherIcon img { width: 65px; height: 65px; }
+.weatherValue p, .weatherDescription p { font-size: 2.5vh; margin-left: 15px; color: var(--fg); }
+.weatherValue p { font-weight: bolder; }
+
+/* СЕТКА НА 4 КОЛОНКИ */
+.linksBlock {
+  grid-row: 3 / span 2; grid-column: 1 / span 4;
+  display: grid; 
+  grid-template-columns: 1fr 1.2fr 1.2fr 1fr;
+  grid-gap: 25px;
+}
+
+/* СТИЛИ ПЛИТОК (КНОПКИ) */
+.buttonsCard {
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; grid-gap: 15px;
+}
+
+.tileButton {
+  background-color: var(--sbg); border-radius: 14px; 
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: var(--fg); box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ФОРСИРУЕМ ЦВЕТ ИКОНОК В ПЛИТКАХ */
+.tileButton svg {
+  width: 4vh !important; height: 4vh !important; margin-bottom: 0.8vh;
+  stroke: var(--accent) !important; color: var(--accent) !important;
+  stroke-width: 2px !important;
+}
+
+.tileButton span { font-size: 1.5vh; font-weight: bold; }
+
+.tileButton:hover { background-color: var(--accent); color: var(--sfg); transform: translateY(-3px); box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4); }
+.tileButton:hover svg { stroke: var(--sfg) !important; color: var(--sfg) !important; }
+
+#rightButtons .tileButton:nth-child(3) { grid-column: span 2; }
+
+/* СТИЛИ КОЛОНОК (СПИСКИ) */
+.listCard {
+  background-color: var(--sbg);
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  padding: 20px 10px;
+  display: flex; flex-direction: column; justify-content: space-around; align-items: center;
+}
+
+.listCard:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); }
+
+.listGroup { display: flex; flex-direction: column; align-items: center; width: 100%; }
+
+/* ФОРСИРУЕМ ЦВЕТ ИКОНОК В КОЛОНКАХ */
+.listGroup svg {
+  width: 3.5vh !important; height: 3.5vh !important; margin-bottom: 1.5vh;
+  stroke: var(--accent) !important; color: var(--accent) !important;
+  stroke-width: 2.5px !important;
+}
+
+.listItem {
+  font-size: 1.8vh; color: var(--fg); padding: 5px 10px; margin: 2px 0;
+  border-radius: 8px; font-weight: bold; text-align: center; width: 85%;
+}
+
+.listItem:hover { background-color: var(--accent); color: var(--sfg); }

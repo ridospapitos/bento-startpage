@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Bento</title>
+    <link rel="shortcut icon" type="image/png" href="assets/icons/favicon.png" />
+    <link rel="stylesheet" href="app.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="timeBlock">
+            <div class="clock">
+                <div id="hour"></div>
+                <div id="separator"></div>
+                <div id="minutes"></div>
+            </div>
+            <div id="greetings"></div>
+        </div>
+
+        <div class="weatherBlock">
+            <div class="date">
+                <div id="month"></div>
+                <div id="day"></div>
+            </div>
+            <div class="weather">
+                <div class="weatherIcon"><img src="assets/icons/OneDark/unknown.png" /></div>
+                <div class="weatherValue"><p>- °<span class="g">c</span></p></div>
+                <div class="weatherDescription"><p></p></div>
+            </div>
+        </div>
+
+        <div class="linksBlock">
+            
+	    <div class="buttonsCard">
+                <a href="https://github.com/" class="tileButton"><i icon-name="git-branch"></i><span>Github</span></a>
+                <a href="https://mail.google.com/" class="tileButton"><i icon-name="mail"></i><span>Gmail</span></a>
+                <a href="https://youtube.com/" class="tileButton"><i icon-name="monitor-play"></i><span>Youtube</span></a>
+                <a href="https://gemini.google.com/" class="tileButton"><i icon-name="bot"></i><span>Gemini</span></a>
+            </div>
+
+            <div class="listCard">
+                <div class="listGroup">
+                    <i icon-name="music"></i>
+                    <a href="https://open.spotify.com/collection/tracks" class="listItem">Lo-Fi Mix</a>
+                    <a href="https://open.spotify.com/playlist/0mc3zvPAJ4pmhr8JzXx2wO" class="listItem">Synthwave</a>
+                    <a href="https://open.spotify.com/playlist/37i9dQZF1E4zEC2JuQ6F9V" class="listItem">Phonk</a>
+                    <a href="https://open.spotify.com/playlist/37i9dQZF1E4x1anUu3sHVb" class="listItem">Gym Playlist</a>
+                </div>
+                <div class="listGroup">
+                    <i icon-name="layers"></i>
+                    <a href="https://www.linkedin.com" class="listItem">Linkedin</a>
+                    <a href="https://devdocs.io/" class="listItem">DevDocs</a>
+                    <a href="https://www.npmjs.com/" class="listItem">Npm</a>
+                    <a href="https://transform.tools/" class="listItem">Transform.tools</a>
+                </div>
+            </div>
+
+            <div class="listCard">
+                <div class="listGroup">
+                    <i icon-name="message-square"></i>
+                    <a href="https://open.spotify.com/" class="listItem">Spotify</a>
+                    <a href="https://www.reddit.com" class="listItem">Reddit</a>
+                    <a href="https://uiverse.io/" class="listItem">Uiverse.io</a>
+                </div>
+                <div class="listGroup">
+                    <i icon-name="code"></i>
+                    <a href="https://www.reddit.com/r/Frontend/" class="listItem">Front</a>
+                    <a href="https://www.reddit.com/r/rust/" class="listItem">Rust</a>
+                    <a href="https://www.reddit.com/r/golang/" class="listItem">Go</a>
+                    <a href="https://github.com/ridospapitos" class="listItem">Repos</a>
+                </div>
+            </div>
+
+            <div class="buttonsCard" id="rightButtons">
+                <a href="https://open.spotify.com/" class="tileButton"><i icon-name="headphones"></i><span>Spotify</span></a>
+                <a href="https://web.telegram.org/" class="tileButton"><i icon-name="send"></i><span>Telegram</span></a>
+                <a href="https://figma.com/" class="tileButton"><i icon-name="pen-tool"></i><span>Figma</span></a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="assets/js/time.js"></script>
+    <script src="assets/js/greeting.js"></script>
+    <script src="assets/js/weather.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
